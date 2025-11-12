@@ -1,0 +1,21 @@
+C:\Users\user\source\repos\MathGame\bin\Debug\MathGame.exe.config
+C:\Users\user\source\repos\MathGame\bin\Debug\MathGame.exe
+C:\Users\user\source\repos\MathGame\bin\Debug\MathGame.pdb
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.Form1.resources
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.Properties.Resources.resources
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.csproj.GenerateResource.cache
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.exe
+C:\Users\user\source\repos\MathGame\obj\Debug\MathGame.pdb
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\bin\Debug\MathGame.exe.config
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\bin\Debug\MathGame.exe
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\bin\Debug\MathGame.pdb
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.csproj.AssemblyReference.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.Form1.resources
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.Properties.Resources.resources
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.csproj.GenerateResource.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.csproj.CoreCompileInputs.cache
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.exe
+C:\Users\hp\Documents\My Workspace\programming-workspace\Programming_Advice_Roadmap\14 - C# - Level 1\SimpleGame\obj\Debug\MathGame.pdb
